@@ -6,6 +6,7 @@ A Bengali and English questionnaire app for early ADHD screening of children in 
 
 - [`app/`](app) – the Expo (React Native) app
 - [`ml/`](ml) – Python code that trains, checks and exports the model, with summary results
+- [`ml/shuchok_colab.ipynb`](ml/shuchok_colab.ipynb) – the full analysis in one notebook for Google Colab (needs the private dataset)
 
 ## Run the app
 
