@@ -1,0 +1,14 @@
+# Private: children's survey answers. Never commit or share.
+*.csv
+!ml/results/*.csv
+*.xlsx
+app/tests/expected.json
+
+# Thesis, papers and drafts stay outside the repository
+*.pdf
+/paper/
+
+.DS_Store
+__pycache__/
+.venv/
+.claude/settings.local.json

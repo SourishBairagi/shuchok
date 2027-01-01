@@ -1,0 +1,14 @@
+item,mean_non_adhd,mean_adhd,auc,p
+diverted,1.167,2.364,0.877,0.0
+details,0.742,2.023,0.842,0.0
+tasks_forgotten,0.833,2.045,0.821,0.0
+focus,0.985,2.045,0.808,0.0
+social_difficulty,0.53,1.795,0.788,0.0
+wait_turn,0.909,2.0,0.788,0.0
+impulsive,0.879,1.841,0.782,0.0
+aggression,0.879,1.955,0.78,0.0
+fidgeting,1.258,2.205,0.762,0.0
+self_control,1.121,2.023,0.748,0.0
+irritation,1.212,2.068,0.73,0.0
+sit_still,1.076,1.818,0.682,0.001
+study_focus,1.015,1.5,0.634,0.007
